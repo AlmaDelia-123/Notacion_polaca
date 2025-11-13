@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <title>Conversor de Notación Polaca</title>
+</head>
+<body>
+  <div class="container">
+    <div class="card p-4">
+      <div class="card-header text-white mb-3">
+        <h3><i class="bi bi-calculator"></i> Conversor de Notación Polaca (Prefija)</h3>
+      </div>
+      <div class="card-body">
+        <p class="text-secondary">
+          Ingresa una expresión en notación polaca (por ejemplo: <strong>* + 2 3 5</strong>).<br>
+          Cada número y operador debe estar separado por un espacio.
+        </p>
+
+        <div class="mb-3">
+          <label for="inputPolaca" class="form-label fw-bold">Expresión Polaca:</label>
+          <input type="text" class="form-control" id="inputPolaca" placeholder="Ejemplo: * + 2 3 5">
+        </div>
+
+        <div class="mb-3">
+          <label for="salidaInfija" class="form-label fw-bold">Expresión Normal (Infija):</label>
+          <input type="text" class="form-control" id="salidaInfija" disabled>
+        </div>
+
+        <div class="mb-3">
+          <label for="resultadoFinal" class="form-label fw-bold">Resultado:</label>
+          <input type="text" class="form-control" id="resultadoFinal" disabled>
+        </div>
+
+        <div class="d-flex flex-wrap justify-content-between mt-4 gap-2">
+          <button class="btn btn-success btn-custom flex-fill" id="btnGuardar">
+            <i class="bi bi-save"></i> Guardar
+          </button>
+          <button class="btn btn-info text-white btn-custom flex-fill" id="btnVerGuardadas">
+            <i class="bi bi-eye"></i> Ver Guardadas
+          </button>
+          <button class="btn btn-danger btn-custom flex-fill" id="btnLimpiarTodo">
+            <i class="bi bi-trash"></i> Limpiar Todo
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./bundle.js"></script>
+</body>
+</html>
